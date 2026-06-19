@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>360° Evaluation — PhotoKitchen</title>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0ece4;--bg2:#e8e2d8;--surface:#ede8df;--surface2:#e4ddd3;--border:rgba(80,60,40,0.12);--border-mid:rgba(80,60,40,0.2);--text:#2a2018;--text-mid:#6b5c48;--text-faint:#a89880;--red:#c0392b;--sans:'Anek Devanagari',system-ui,sans-serif}
+body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");background-repeat:repeat;color:var(--text);font-family:var(--sans);min-height:100vh}
+#top-nav{position:fixed;top:0;left:0;right:0;height:52px;background:rgba(240,236,228,0.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--border-mid);display:flex;align-items:center;padding:0 28px}
+.nav-logo{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--text)}
+.wrap{max-width:900px;margin:0 auto;padding:100px 40px 80px}
+.eyebrow{font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:14px}
+h1{font-size:clamp(2.2rem,5vw,3.2rem);font-weight:700;line-height:1.05;margin-bottom:10px;letter-spacing:-.01em;color:var(--text)}
+h1 em{font-style:normal;color:var(--red)}
+.desc{font-size:.83rem;color:var(--text-mid);line-height:1.8;max-width:480px;margin-bottom:52px;font-weight:300}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:8px}
+.emp-card{background:var(--surface);border:1px solid var(--border-mid);padding:20px 18px 18px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:3px;transition:all .18s;position:relative}
+.emp-card:hover{border-color:var(--red);background:var(--surface2)}
+.emp-nick{font-size:1.3rem;font-weight:700;color:var(--text);line-height:1.1;letter-spacing:-.01em}
+.emp-name-small{font-size:.66rem;color:var(--text-faint);margin-top:1px}
+.emp-pos{font-size:.68rem;color:var(--text-mid);margin-top:3px;font-weight:300}
+.emp-arrow{position:absolute;bottom:14px;right:16px;font-size:.85rem;color:var(--red);opacity:0;transition:opacity .15s}
+.emp-card:hover .emp-arrow{opacity:1}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr}.wrap{padding:80px 20px 60px}}
+</style>
+</head>
+<body>
+<div id="top-nav"><span class="nav-logo">PhotoKitchen</span></div>
+<div class="wrap">
+  <div class="eyebrow">PhotoKitchen · Performance Review</div>
+  <h1>360°<br/><em>Evaluation</em></h1>
+  <p class="desc">Select your name to open your evaluation form. Complete both sections — self and peer — then submit.</p>
+  <div class="grid">
+    <a class="emp-card" href="alexandra.html">
+      <span class="emp-nick">Alex</span>
+      <span class="emp-name-small">Alexandra C. Soriano</span>
+      <span class="emp-pos">Junior Food Stylist</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="allysa.html">
+      <span class="emp-nick">Ysay</span>
+      <span class="emp-name-small">Allysa Mari A. Viardo</span>
+      <span class="emp-pos">Senior Food Stylist</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="andrea.html">
+      <span class="emp-nick">Andi</span>
+      <span class="emp-name-small">Andrea Paulina Nera Lanuza</span>
+      <span class="emp-pos">Senior Photographer / Videographer / Designer</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="anna.html">
+      <span class="emp-nick">Chin</span>
+      <span class="emp-name-small">Anna Suzette Hernandez Marinas</span>
+      <span class="emp-pos">Accounts Manager / Producer</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="anne.html">
+      <span class="emp-nick">Shen</span>
+      <span class="emp-name-small">Anne Shirley V. Mascariñas</span>
+      <span class="emp-pos">Senior Food Stylist / Cost &amp; Sales Management</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="katrina.html">
+      <span class="emp-nick">KC</span>
+      <span class="emp-name-small">Katrina Camil Baylon Aguila</span>
+      <span class="emp-pos">Head of Accounts and Sales</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="kyla.html">
+      <span class="emp-nick">Kyla</span>
+      <span class="emp-name-small">Kyla Dominique Lacambacal Pasicolan</span>
+      <span class="emp-pos">Senior Videographer and Editor</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="gilbert.html">
+      <span class="emp-nick">Gilbert</span>
+      <span class="emp-name-small">Gilbert Batac Lopez</span>
+      <span class="emp-pos">Studio Maintenance Manager</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="regie.html">
+      <span class="emp-nick">Regie</span>
+      <span class="emp-name-small">Regie T. Magayaga</span>
+      <span class="emp-pos">Cook and Kitchen Assistant</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="glenneth.html">
+      <span class="emp-nick">Lins</span>
+      <span class="emp-name-small">Glenneth Menor Lopez</span>
+      <span class="emp-pos">Studio Maintenance Manager and Assistant</span>
+      <span class="emp-arrow">→</span>
+    </a>
+    <a class="emp-card" href="jaysee.html">
+      <span class="emp-nick">Jaysee</span>
+      <span class="emp-name-small">Jaysee</span>
+      <span class="emp-pos">Admin and HR</span>
+      <span class="emp-arrow">→</span>
+    </a></div>
+</div>
+</body></html>
